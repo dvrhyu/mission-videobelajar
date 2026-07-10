@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Masuk ke akun videobelajar kamu untuk melanjutkan pembelajaran.">
         <title>Login | videobelajar</title>
 
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -15,49 +16,54 @@
     </head>
     <body>
         
-        <div class="navbar">
+        <header class="navbar">
             <div class="container">
-                <div class="box-navbar">
+                <nav class="box-navbar" aria-label="Navigasi Utama">
                     <div class="logo"> 
-                        <img src="dist/img/logo.svg" alt="Logo Videobelajar"> 
+                        <a href="beranda.html" aria-label="Beranda">
+                            <img src="dist/img/logo.svg" alt="Logo Videobelajar"> 
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+            
+        <div class="auth-wrapper">
+            <form class="login-container" action="#" method="POST">
+                <h1>Masuk ke Akun</h1>
+                <p class="subtitle">Yuk, lanjutin belajarmu di videobelajar</p>
+
+                <div class="input-box">
+                    <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan Email" required autocomplete="email">
+                </div>
+                
+                <div class="input-box password-group">
+                    <label for="password">Password <span class="required" aria-hidden="true">*</span></label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" name="password" placeholder="Masukkan password" required autocomplete="current-password">
+                        <i class="fa-solid fa-eye" id="togglePassword" role="button" aria-label="Tampilkan password" tabindex="0"></i>
                     </div>
                 </div>
-            </div>
-        </div>
-            
-        <div class="login-container">
-            <h2>Masuk ke Akun</h2>
-            <p class="subtitle">Yuk, lanjutin belajarmu di videobelajar</p>
 
-            <div class="input-box">
-                <label for="email">Email <span class="required">*</span></label>
-                <input type="email" id="email" placeholder="Masukkan Email">
-            </div>
-            
-            <div class="input-box password-group">
-                <label for="password">Password <span class="required">*</span></label>
-                <div class="password-wrapper">
-                    <input type="password" id="password" placeholder="Masukkan password">
-                    <i class="fa-solid fa-eye" id="togglePassword"></i>
+                <div class="form-action">
+                    <a href="#">Lupa Password?</a>
                 </div>
-            </div>
-
-            <div class="form-action">
-                <a href="#">Lupa Password?</a>
-            </div>
-            <button class="login-btn">Masuk</button>
-
-            <button class="register-btn">Daftar</button>
-
-            <div class="divider">
-                <span>Atau</span>
-            </div>
-
-            <button class="google-btn">
-                <i class="fa-brands fa-google"></i>
-                Masuk dengan Google
-            </button>
                 
+                <button type="submit" class="login-btn">Masuk</button>
+
+                <button type="button" class="register-btn">Daftar</button>
+
+                <div class="divider">
+                    <span>Atau</span>
+                </div>
+
+                <button type="button" class="google-btn">
+                    <i class="fa-brands fa-google" aria-hidden="true"></i>
+                    Masuk dengan Google
+                </button>
+                    
+            </form>
         </div>
 
         <script src="dist/js/script.js"></script>

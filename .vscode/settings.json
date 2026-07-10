@@ -1,0 +1,6 @@
+{
+    "chat.extensionUnification.enabled": false,
+    "inlineChat.askInChat": true,
+    "chat.planReview.inlineEditor.enabled": false,
+    "chat.disableAIFeatures": true
+}

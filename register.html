@@ -16,7 +16,7 @@
     </head>
     <body>
         
-        <div class="navbar">
+        <header class="navbar">
             <div class="container">
                 <div class="box-navbar">
                     <div class="logo"> 
@@ -24,14 +24,14 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </header>
             
-        <main class="main-content"> 
+        <div class="auth-wrapper"> 
             
             <div class="register-container">
                 
                 <div class="header-box">
-                    <h2>Pendaftaran Akun</h2>
+                    <h1>Pendaftaran Akun</h1>
                     <p class="subtitle">Yuk, daftarkan akunmu sekarang juga!</p>
                 </div>
                 
@@ -45,12 +45,33 @@
                         <label for="email">Email <span class="required">*</span></label>
                         <input type="email" id="email-reg">
                     </div>
-
-                    <div class="input-box">
-                        <label for="phone">No. HP <span class="required">*</span></label>
-                        <input type="tel" id="phone">
+                    
+                    <div class="input-box gender-box">
+                        <label for="gender">Jenis Kelamin <span class="required" aria-hidden="true">*</span></label>
+                        <select id="gender" name="gender" class="select-box" required>
+                        <option value="" disabled selected>Pilih Jenis Kelamin</option>
+                        <option value="pria">Pria</option>
+                        <option value="wanita">Wanita</option>
+                        </select>
                     </div>
 
+                    <div class="form-group">
+                  <label class="label">No. Hp <span class="asterisk">*</span></label>
+        
+                 <div class="phone-input-container">
+                    <div class="dial-code-wrapper">
+                    <select id="dialCode" name="dial_code" class="dial-code-select" required>
+                        <option value="+62">🇮🇩 +62</option>
+                        <option value="+65">🇸🇬 +65</option>
+                        <option value="+60">🇲🇾 +60</option>
+                        <option value="+66">🇹🇭 +66</option>
+                        </select>
+                </div>
+                    <input type="tel" class="phone-input" id="phoneField">
+                    </div>
+              </div>
+
+                    
                     <div class="input-box password-group">
                         <label for="password">Kata Sandi <span class="required">*</span></label>
                         <div class="password-wrapper">
@@ -86,6 +107,6 @@
                     </button>
                 </div>
                     
-            </div> </main> <script src="dist/js/script.js"></script>
+            </div> </div> <script src="dist/js/script.js"></script>
     </body>
 </html>
